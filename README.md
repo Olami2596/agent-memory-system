@@ -163,7 +163,7 @@ If the repository is already on your computer, open PowerShell or a terminal and
 To clone it from GitHub:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Olami2596/agent-memory-system.git
 cd agent-memory-system
 ```
 
