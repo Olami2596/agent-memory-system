@@ -1,0 +1,9 @@
+
+google-genai==3.8.0
+groq==1.7.0
+httpx==0.29.0
+numpy==2.5.5
+pyairtable==3.5.1
+pydantic==2.14.4
+python-dotenv==1.2.4
+sentence-transformers==6.3.0
